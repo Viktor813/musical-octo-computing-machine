@@ -1,0 +1,3 @@
+---
+# Замените ubuntu на своего SSH-пользователя.
+ansible_user: ubuntu

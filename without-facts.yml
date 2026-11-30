@@ -1,0 +1,9 @@
+---
+- name: Сравнить время выполнения
+  hosts: webservers
+  gather_facts: false
+
+  tasks:
+    - name: Вывести постоянное сообщение
+      ansible.builtin.debug:
+        msg: "Проверка времени выполнения плейбука"

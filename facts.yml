@@ -1,0 +1,13 @@
+---
+- name: Показать факты управляемого сервера
+  hosts: webservers
+  gather_facts: true
+
+  tasks:
+    - name: Объем оперативной памяти в MB
+      ansible.builtin.debug:
+        var: ansible_facts['memtotal_mb']
+
+    - name: Название дистрибутива
+      ansible.builtin.debug:
+        var: ansible_facts['distribution']

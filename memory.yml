@@ -1,0 +1,11 @@
+---
+- name: Создать учебную конфигурацию памяти
+  hosts: webservers
+  gather_facts: true
+
+  tasks:
+    - name: Записать pg-memory.conf на управляемый сервер
+      ansible.builtin.template:
+        src: pg-memory.conf.j2
+        dest: /tmp/pg-memory.conf
+        mode: "0644"
